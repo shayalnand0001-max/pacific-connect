@@ -17,7 +17,7 @@
   <div id="ageModal" class="fixed inset-0 bg-black/90 flex items-center justify-center z-50 modal">
     <div class="bg-[#0f2a4a] p-8 rounded-2xl max-w-md text-center border border-cyan-500">
       <h2 class="text-3xl font-bold mb-4">Are you 18 years or older?</h2>
-      <p class="mb-6 text-gray-300">This website contains adult content. You must be 18+ to enter.</p>
+      <p class="mb-6 text-gray-300">This community contains adult content. You must be 18+ to enter and participate.</p>
       <div class="flex gap-4 justify-center">
         <button onclick="denyAge()" class="px-8 py-3 bg-gray-600 hover:bg-gray-700 rounded-xl font-semibold">No, I'm under 18</button>
         <button onclick="acceptAge()" class="px-8 py-3 bg-cyan-500 hover:bg-cyan-600 rounded-xl font-semibold">Yes, I am 18+</button>
@@ -26,35 +26,35 @@
     </div>
   </div>
 
-  <!-- MAIN CONTENT (hidden until age confirmed) -->
+  <!-- MAIN CONTENT -->
   <main id="mainContent" class="hidden flex-1">
     <div class="max-w-3xl mx-auto px-6 py-12">
       <div class="text-center mb-12">
         <h1 class="text-5xl font-bold tracking-tight mb-3">Pacific Connect</h1>
-        <p class="text-xl text-cyan-300">Exclusive Adult Community for the Pacific Islands &amp; Beyond</p>
+        <p class="text-xl text-cyan-300">Exclusive Adult Community for the Pacific Islands & Beyond</p>
       </div>
 
       <div class="bg-[#112f52] rounded-3xl p-10 shadow-2xl">
         <h2 class="text-3xl font-semibold mb-6 text-center">Welcome to the private side 🌴</h2>
         <p class="text-lg leading-relaxed text-gray-300 mb-8">
-          Join thousands of adults from Fiji, Samoa, Tonga, Hawaii &amp; more in our private Telegram community. 
-          Real people, real chats, exclusive adult content, and no censorship.
+          Join adults from Fiji, Samoa, Tonga, Hawaii & more in our Telegram group. 
+          Real discussions, exclusive adult content shares, meetups, and uncensored fun. Connect now!
         </p>
         
         <div class="flex justify-center">
-          <a id="connectBtn" href="https://t.me/yourrealjoinlink" 
-             onclick="this.innerHTML='Connecting...'; setTimeout(()=>window.location.href=this.href,800)"
+          <a id="connectBtn" href="https://t.me/+x0NYzbhVVLo4NDFh" 
+             onclick="this.innerHTML='Joining PACIFIC Connect...'; setTimeout(()=>window.location.href=this.href,800)"
              class="block bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white text-2xl font-bold py-6 px-16 rounded-2xl shadow-xl transition-all active:scale-95">
-            CONNECT NOW
+            JOIN TELEGRAM GROUP
           </a>
         </div>
         
-        <p class="text-center text-xs text-gray-400 mt-8">Step 1 of 1 • Age verified • 100% private</p>
+        <p class="text-center text-xs text-gray-400 mt-8">Step 1 of 1 • Age verified • 100% private community</p>
       </div>
 
       <!-- Trust signals -->
       <div class="flex justify-center gap-8 mt-10 text-sm text-gray-400">
-        <div>🔒 100% Private</div>
+        <div>🔒 Fully Private</div>
         <div>18+ Only</div>
         <div>Real Pacific Members</div>
       </div>
@@ -72,7 +72,7 @@
         <button onclick="showModal('termsModal')" class="hover:text-cyan-300">Terms of Service</button>
         <button onclick="showModal('2257Modal')" class="hover:text-cyan-300">18 U.S.C. 2257</button>
       </div>
-      <p class="mt-6 text-[10px]">This is an affiliate site. We may earn commissions from links. No content is produced by us.</p>
+      <p class="mt-6 text-[10px]">This is an affiliate marketing site. We may earn commissions from referrals or promoted offers. No content hosted/produced by us.</p>
     </div>
   </footer>
 
@@ -80,7 +80,7 @@
   <div id="privacyModal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-50 p-4">
     <div class="bg-[#0f2a4a] rounded-2xl max-w-2xl max-h-[90vh] overflow-auto p-8">
       <h3 class="text-2xl font-bold mb-4">Privacy Policy</h3>
-      <p class="text-sm leading-relaxed">We do not collect personal data except basic cookies for functionality. We use affiliate links and may earn commissions. Your IP and device info may be shared with CrakRevenue or our partners for tracking purposes. We do not sell your data. Full policy available on request.</p>
+      <p class="text-sm leading-relaxed">We respect your privacy. We use minimal cookies for site functionality only. No personal data is collected beyond basic analytics. Affiliate links may share referral data with partners (e.g., CrakRevenue) for commission tracking. We do not sell data. Contact us for questions.</p>
       <button onclick="hideModals()" class="mt-6 px-6 py-2 bg-cyan-500 rounded-xl">Close</button>
     </div>
   </div>
@@ -88,21 +88,21 @@
   <div id="termsModal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-50 p-4">
     <div class="bg-[#0f2a4a] rounded-2xl max-w-2xl max-h-[90vh] overflow-auto p-8">
       <h3 class="text-2xl font-bold mb-4">Terms of Service</h3>
-      <p class="text-sm leading-relaxed">You must be 18+. No illegal content, no spam, no minors. We reserve the right to remove anyone violating rules. This site is for entertainment only.</p>
+      <p class="text-sm leading-relaxed">Users must be 18+. No illegal activities, spam, or sharing of minors' content. We reserve the right to remove violators from the community. This site promotes affiliate offers and communities for entertainment only.</p>
       <button onclick="hideModals()" class="mt-6 px-6 py-2 bg-cyan-500 rounded-xl">Close</button>
     </div>
   </div>
 
   <div id="2257Modal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-50 p-4">
     <div class="bg-[#0f2a4a] rounded-2xl max-w-2xl max-h-[90vh] overflow-auto p-8 text-sm">
-      <h3 class="text-2xl font-bold mb-4">18 U.S.C. § 2257 Compliance</h3>
-      <p>All models appearing on linked sites are 18 years of age or older. This website is an affiliate marketing site and does not produce, host, or create any adult content. We act solely as a referrer. Custodian of Records: Pacific Connect, Suva, Fiji. Questions regarding 2257 compliance should be directed to the individual producers of the content.</p>
+      <h3 class="text-2xl font-bold mb-4">18 U.S.C. § 2257 Compliance Statement</h3>
+      <p>All models/participants in any linked or promoted content are 18+ at time of production. This site is an affiliate/referral platform only and does not produce, host, or control adult content. Records are maintained by respective content producers. For inquiries: Pacific Connect, Suva, Fiji.</p>
       <button onclick="hideModals()" class="mt-6 px-6 py-2 bg-cyan-500 rounded-xl">Close</button>
     </div>
   </div>
 
   <script>
-    // Age gate logic
+    // Age gate
     function acceptAge() {
       localStorage.setItem('ageVerified', 'true');
       document.getElementById('ageModal').classList.add('hidden');
@@ -112,21 +112,18 @@
       window.location.href = "https://www.google.com";
     }
 
-    // Check if already verified
     if (localStorage.getItem('ageVerified') === 'true') {
       document.getElementById('ageModal').classList.add('hidden');
       document.getElementById('mainContent').classList.remove('hidden');
     }
 
-    // Modal helpers
+    // Modals
     function showModal(id) {
       document.getElementById(id).classList.remove('hidden');
     }
     function hideModals() {
-      document.querySelectorAll('.fixed.inset-0').forEach(m => m.classList.add('hidden'));
+      document.querySelectorAll('.fixed.inset-0:not(#ageModal)').forEach(m => m.classList.add('hidden'));
     }
-
-    // Tailwind script already loaded
   </script>
 </body>
 </html>
